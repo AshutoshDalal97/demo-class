@@ -1,3 +1,3 @@
 # demo-class
 <br>
-Author:- Dr Ashutosh Dalal
+Author:- Dr Ashutosh Kumar Dalal
